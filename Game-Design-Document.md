@@ -7,10 +7,10 @@ The game is a puzzle game with 3D platformer mechanics, reactive environment and
 
 ### Design Goals
 The game aims to achieve the following goals:
-- Involve player into resolving dependencies and other forms of puzzles
+- Involve player into finding dependencies among puzzles
 - Bring maze-feel to the levels, constantly provoking thinking process
-- Have fun and rewarding graphical and musical atmosphere
-- Game should have more than 3 hours of gameplay
+- Have fun and rewarding graphical and musical experience
+- Game should have at least 3 hours of pure gameplay from start to finish
 
 ### Influences & Sources
 Strong influences are puzzle platformer games such as: Portal, Trine, Refunct. Main source of inspiration for this very project is a Refunct game, which has simple to no interface and straight gaming process.
