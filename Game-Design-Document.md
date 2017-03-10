@@ -74,6 +74,8 @@ It is necessary to establish futuristic ambient atmosphere which would create bo
 Effects has to be stylized according to artistic environment which would be developed further down the project.
 
 # Story
+Story is absent in this game.
+
 ### Player Characters
 ### Secondary Characters
 ### Enemy Characters
@@ -82,6 +84,7 @@ Effects has to be stylized according to artistic environment which would be deve
 ### Story Outline
 
 # Level requirements
+- 
 
 # Technical Specifications
 ### Game Engine
