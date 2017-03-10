@@ -1,4 +1,4 @@
-> Purpose of this project is to incorporate all the Unreal Engine knowledge gained from tutorials into a playable alpha-version of an puzzle platformer game. There should be 3 levels completed as proof of concept. Simple puzzles should take place and complexity should vary from very easy to advanced.
+> Purpose of this project is to incorporate all the Unreal Engine knowledge gained from tutorials into a playable alpha-version of an puzzle platformer game. There should be 3 levels completed as proof of concept. Complexity of levels should vary while player progresses through the game.
 
 > Reference GDD - http://marceltau.com/files/Arcana_Project_GDD.pdf
 
