@@ -32,33 +32,24 @@ Gameplay principle is simple - player walks and jumps across the platforms with 
 ### Game Flow
 Actions that the Player Character (PC) can perform are:
 - Move across the map
-- Jump up and climb up small rocks, edges
-- Fight enemies (?)
-- Interact with items, collect and use them
+- Jump onto platroms
+- Interact with buttons, gears, levers
+- Collect and use items
 - Sprint while Stamina level is available
-- Craft or combine necessary for quests items from the inventory
-- (tbd)
 
 ### Characters / Units
-- _Main character_ - 
-- _Old man in front of his hut_ - 
-- _Sailor at port_ - 
-- (tbd)
+- _Main character_ is the only one present in the game 
 
 ### Game Play Elements
 These are elements present in the game level that the PC can interact with:
 - Gear levers to start up mechanisms
 - Buttons to open / enable something
-- Keys to unlock doors
-- Crafting materials, parts of some whole mechanism, chemicals
-- (tbd)
 
 ### Game Physics and Statistics
-Physics in the game work as such:
+Physics in the game works as such:
 - player walks and can perform single sprints with stamina level decreasing
 - player jumps in regular person's fashion
-- gravity is standard
-- (tbd)
+- gravity is subject to change depending on mechanics of the level
 
 ### Multiplayer
 The game is strictly a single-player.
@@ -73,14 +64,14 @@ introduces the look and feel of the game and of the series with involving musica
 music volume.
 
 # Art and Video
-This section is incomplete due to small scale of the project, and not much art or cinematic's is assumed to be present.
+Art is simple and thematic. Theme varies with each level, but has to be somewhat progressive and futuristic.
 
 ## Sound and Music
-
 ### Overall Goals
-The goal of the music within the game is to set the mood of the world as well as recognize a moment of success. Music plays great role in such a project and is aimed to submerge a person into story atmosphere. The whole game is seen to be somewhat of a interactive movie or dynamic comic book, thus the music is required to be one of the corner stones.
+It is necessary to establish futuristic ambient atmosphere which would create both relaxed but engaging experience. Consider partnership with artists like Kisnou.
 
 ### Sound FX
+Effects has to be stylized according to artistic environment which would be developed further down the project.
 
 # Story
 ### Player Characters
